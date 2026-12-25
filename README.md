@@ -105,7 +105,7 @@ The dashboard is one interactive page. Use the slicers, or click any chart, and 
 </p>
 
 <p align="center">
-  <img src="Images/Screenshot%202026-12-22%20232546.png" width="900" alt="Superstore Power BI dashboard">
+  <img src="https://github.com/Sneha-AT12/Superstore-Data-Analysis/blob/main/Images/Screenshot%202026-12-25%20151443.png" width="900" alt="Superstore Power BI dashboard">
 </p>
 <p align="center"><i>Power BI dashboard: 2.30M revenue, 38K units sold, 286.24K net profit and 12.47% profit margin.</i></p>
 
