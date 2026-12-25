@@ -101,7 +101,7 @@ The dashboard is one interactive page. Click any chart, or use the slicers, and 
 </p>
 
 <p align="center">
-  <img src="images/1_dashboard.png" width="900" alt="Superstore Power BI dashboard">
+  <img src="https://github.com/Sneha-AT12/Superstore-Data-Analysis/blob/main/Images/Screenshot%202026-12-22%20232546.png" width="900" alt="Superstore Power BI dashboard">
 </p>
 <p align="center"><i>Superstore sales dashboard in Power BI.</i></p>
 
